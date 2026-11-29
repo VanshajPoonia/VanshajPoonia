@@ -14,7 +14,7 @@
 
 Hi, I'm Vanshaj. I build full-stack products and AI tools, and I'm writing a small operating system in Rust to learn what sits underneath them.
 
-- Software engineer at **Helix Grid** (part-time), working on LLM features
+- AI engineer at **Helix Grid** (part-time), working on LLM features
 - Studying **AI and Data Science at IIT Jodhpur**
 - Contributing to open source since Hacktoberfest 2021. Lately in **Grafana Pathfinder**, **ClickHouse Loom**, **MDN** and **vacanza/holidays**
 - Off the keyboard, I play guitar
